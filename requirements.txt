@@ -1,0 +1,4 @@
+google-generativeai
+scikit-learn
+numpy
+pandas
